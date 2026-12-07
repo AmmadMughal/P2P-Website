@@ -24,6 +24,11 @@ Users on the same internet connection can exchange data with each other directly
 - CSS
 - JavaScript
 
+## How to use
+
+1. Extract `Design.rar` to view the design files.
+2. Open the frontend files in a browser to try the P2P features.
+
 ## Author
 
 Ammad Mughal — https://github.com/AmmadMughal
